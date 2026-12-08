@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi Tiết Đặc Sản - Hương Vị Quê</title>
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-i18n="topbar_ship">Giao hàng toàn quốc • Miễn phí vận chuyển đơn từ 500.000₫</span>
+        <span>Hotline: 0326924660</span>
+      </div>
+      <div>
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="vi" onclick="setLang('vi')">VI</button>
+          <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="Images/logo thương hiệu.jpg" alt="Hương Vị Quê" style="width:40px; height:40px; border-radius:10px; object-fit:cover;">
+        <span>Hương Vị Quê</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Trang chủ</a>
+        <a href="shop.html" class="active">Cửa hàng</a>
+        <a href="shop.html?region=mien-bac">Miền Bắc</a>
+        <a href="shop.html?region=mien-trung">Miền Trung</a>
+        <a href="shop.html?region=mien-nam">Miền Nam</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div id="auth-slot"></div>
+        <a href="cart.html" class="cart-btn">
+          <span>Giỏ hàng</span>
+          <span class="cart-count">0</span>
+          <span class="cart-total-text">0₫</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div id="product-detail-container"></div>
+
+      <div style="margin-top:56px;">
+        <h2 style="color:var(--primary-dark); margin-bottom:20px;" data-i18n="related_title">Đặc sản cùng tỉnh thành</h2>
+        <div class="product-grid" id="related-products"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        © 2026 Hương Vị Việt - Bài thực hành LAB 1 Thiết Kế Web (6651071068)
+      </div>
+    </div>
+  </footer>
+
+  <script src="Scripts/data.js"></script>
+  <script src="Scripts/app.js"></script>
+</body>
+</html>

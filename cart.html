@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ Hàng - Hương Vị Quê</title>
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-i18n="topbar_ship">Giao hàng toàn quốc • Miễn phí vận chuyển đơn từ 500.000₫</span>
+        <span>Hotline: 0326924660</span>
+      </div>
+      <div>
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="vi" onclick="setLang('vi')">VI</button>
+          <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="Images/logo thương hiệu.jpg" alt="Hương Vị Quê" style="width:40px; height:40px; border-radius:10px; object-fit:cover;">
+        <span>Hương Vị Quê</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Trang chủ</a>
+        <a href="shop.html">Cửa hàng</a>
+        <a href="shop.html?region=mien-bac">Miền Bắc</a>
+        <a href="shop.html?region=mien-trung">Miền Trung</a>
+        <a href="shop.html?region=mien-nam">Miền Nam</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div id="auth-slot"></div>
+        <a href="cart.html" class="cart-btn">
+          <span>Giỏ hàng</span>
+          <span class="cart-count">0</span>
+          <span class="cart-total-text">0₫</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 style="color:var(--primary-dark); margin-bottom:24px;" data-i18n="cart_title">Giỏ Hàng Của Bạn</h1>
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th data-i18n="cart_col_prod">Sản phẩm</th>
+            <th data-i18n="cart_col_price">Đơn giá</th>
+            <th data-i18n="cart_col_qty">Số lượng</th>
+            <th data-i18n="cart_col_total">Thành tiền</th>
+            <th data-i18n="cart_col_act">Thao tác</th>
+          </tr>
+        </thead>
+        <tbody id="cart-tbody"></tbody>
+      </table>
+
+      <div class="cart-summary">
+        <h3 style="margin-bottom:14px; color:var(--primary-dark);" data-i18n="cart_checkout_title">Thông tin thanh toán</h3>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+          <span data-i18n="cart_subtotal_lbl">Tạm tính:</span>
+          <strong id="cart-subtotal">0₫</strong>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:12px;">
+          <span data-i18n="cart_ship_lbl">Phí vận chuyển:</span>
+          <strong id="cart-shipping">0₫</strong>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:18px; border-top:1px solid var(--border); padding-top:12px; margin-bottom:20px;">
+          <span data-i18n="cart_total_lbl">Tổng cộng:</span>
+          <strong id="cart-total" style="color:var(--accent);">0₫</strong>
+        </div>
+        <form id="checkout-form" style="display:flex; flex-direction:column; gap:10px;">
+          <input type="text" placeholder="Họ và tên người nhận" required style="padding:10px; border:1px solid var(--border); border-radius:8px; font-family:inherit;">
+          <input type="tel" placeholder="Số điện thoại" required style="padding:10px; border:1px solid var(--border); border-radius:8px; font-family:inherit;">
+          <input type="text" placeholder="Địa chỉ giao hàng" required style="padding:10px; border:1px solid var(--border); border-radius:8px; font-family:inherit;">
+          <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="cart_order_btn">Đặt Hàng Ngay</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        © 2026 Hương Vị Việt - Bài thực hành LAB 1 Thiết Kế Web (6651071068)
+      </div>
+    </div>
+  </footer>
+
+  <script src="Scripts/data.js"></script>
+  <script src="Scripts/app.js"></script>
+</body>
+</html>

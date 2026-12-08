@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hương Vị Quê - Nơi Hương Quê Hội Tụ | Đặc Sản 3 Miền</title>
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-i18n="topbar_ship">Giao hàng toàn quốc • Miễn phí vận chuyển đơn từ 500.000₫</span>
+        <span>Hotline: 0326924660</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="vi" onclick="setLang('vi')">VI</button>
+          <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="Images/logo thương hiệu.jpg" alt="Hương Vị Quê" style="width:40px; height:40px; border-radius:10px; object-fit:cover;">
+        <span>Hương Vị Quê</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="active" data-i18n="nav_home">Trang chủ</a>
+        <a href="shop.html" data-i18n="nav_shop">Cửa hàng</a>
+        <a href="shop.html?region=mien-bac" data-i18n="nav_north">Miền Bắc</a>
+        <a href="shop.html?region=mien-trung" data-i18n="nav_central">Miền Trung</a>
+        <a href="shop.html?region=mien-nam" data-i18n="nav_south">Miền Nam</a>
+        <a href="contact.html" data-i18n="nav_contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div id="auth-slot"></div>
+        <a href="cart.html" class="cart-btn">
+          <span data-i18n="cart_label">Giỏ hàng</span>
+          <span class="cart-count">0</span>
+          <span class="cart-total-text">0₫</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="search-strip">
+    <div class="container search-strip-inner">
+      <form class="search-box" onsubmit="handleGlobalSearch(event)">
+        <input type="text" data-i18n-placeholder="search_placeholder" placeholder="Tìm món đặc sản, tỉnh thành (vd: Cốm làng Vòng, Chả mực, Bánh pía...)">
+        <button type="submit" data-i18n="search_btn">Tìm kiếm</button>
+      </form>
+      <div class="quick-regions">
+        <a href="shop.html?region=mien-bac" class="region-pill" data-i18n="nav_north">Miền Bắc</a>
+        <a href="shop.html?region=mien-trung" class="region-pill" data-i18n="nav_central">Miền Trung</a>
+        <a href="shop.html?region=mien-nam" class="region-pill" data-i18n="nav_south">Miền Nam</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag" data-i18n="hero_tag">TINH HOA ẨM THỰC VIỆT NAM</span>
+        <h1 data-i18n="hero_title">Đặc sản 3 miền, chuẩn vị từng tỉnh thành</h1>
+        <p data-i18n="hero_desc">Khám phá hơn 350 món ngon trứ danh từ 34 tỉnh thành Bắc - Trung - Nam. Chọn ngay vùng miền hoặc tỉnh thành bạn yêu thích để đặt mua đặc sản chính gốc.</p>
+        <div class="hero-btns">
+          <a href="shop.html" class="btn btn-primary" data-i18n="hero_btn_shop">Mua sắm ngay</a>
+          <a href="#vietnam-map" class="btn btn-outline" data-i18n="hero_btn_map">Bản đồ ẩm thực</a>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <img src="Images/ban-do-am-thuc-viet-nam.jpg" alt="Bản đồ ẩm thực Việt Nam">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom: 24px;">
+    <div class="container">
+      <div class="about-card">
+        <h2>HƯƠNG VỊ QUÊ – NƠI HƯƠNG QUÊ HỘI TỤ</h2>
+        <p>Mỗi vùng đất Việt Nam đều mang trong mình những hương vị riêng, gắn liền với văn hóa, con người và những ký ức thân thương.</p>
+        <p><strong>Hương Vị Quê</strong> ra đời với mong muốn mang tinh hoa ẩm thực ba miền Bắc – Trung – Nam đến gần hơn với mọi người. Từ những món ăn truyền thống đậm đà đến các đặc sản dân dã, mỗi món ngon đều là một câu chuyện về quê hương và bản sắc Việt.</p>
+        <p>Chúng tôi không chỉ mang đến những món ăn ngon mà còn mong muốn gửi gắm tình yêu quê nhà trong từng hương vị, để dù bạn ở bất cứ đâu vẫn có thể cảm nhận được nét thân quen của ẩm thực Việt Nam.</p>
+        <p class="about-slogan">Hương Vị Quê – Một hành trình, ba miền thương nhớ.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="vietnam-map">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="map_title">Bản Đồ Ẩm Thực Việt Nam Mô Phỏng</h2>
+        <p data-i18n="map_subtitle">Chọn một vùng miền trên bản đồ, sau đó chọn tỉnh thành để xem thực đơn đặc sản</p>
+      </div>
+      <div class="map-layout">
+        <div class="vn-map-wrap">
+          <div style="font-weight:800; font-size:13px; color:var(--primary-dark); margin-bottom:8px;">BẢN ĐỒ 34 TỈNH THÀNH VIỆT NAM</div>
+          <svg class="vn-svg" viewBox="0 0 300 540" xmlns="http://www.w3.org/2000/svg" style="max-width:340px;">
+            <!-- MIỀN BẮC (15 tỉnh thành) -->
+            <polygon class="prov-shape" data-province="Lai Châu" onclick="selectMapProvince('Lai Châu')" points="55,48 88,38 92,72 62,82" fill="#b45309"/>
+            <text class="prov-label" x="74" y="63">Lai Châu</text>
+
+            <polygon class="prov-shape" data-province="Điện Biên" onclick="selectMapProvince('Điện Biên')" points="48,82 78,76 82,112 52,118" fill="#d97706"/>
+            <text class="prov-label" x="65" y="100">Điện Biên</text>
+
+            <polygon class="prov-shape" data-province="Lào Cai" onclick="selectMapProvince('Lào Cai')" points="88,38 122,35 125,75 92,72" fill="#451a03"/>
+            <text class="prov-label" x="107" y="58">Lào Cai</text>
+
+            <polygon class="prov-shape" data-province="Tuyên Quang" onclick="selectMapProvince('Tuyên Quang')" points="122,35 154,28 156,74 125,75" fill="#92400e"/>
+            <text class="prov-label" x="139" y="54">Tuyên Quang</text>
+
+            <polygon class="prov-shape" data-province="Cao Bằng" onclick="selectMapProvince('Cao Bằng')" points="154,24 192,26 188,58 156,56" fill="#d97706"/>
+            <text class="prov-label" x="172" y="44">Cao Bằng</text>
+
+            <polygon class="prov-shape" data-province="Sơn La" onclick="selectMapProvince('Sơn La')" points="78,76 118,75 115,116 82,112" fill="#f59e0b"/>
+            <text class="prov-label" x="98" y="98">Sơn La</text>
+
+            <polygon class="prov-shape" data-province="Phú Thọ" onclick="selectMapProvince('Phú Thọ')" points="118,75 144,75 142,110 115,110" fill="#b45309"/>
+            <text class="prov-label" x="130" y="95">Phú Thọ</text>
+
+            <polygon class="prov-shape" data-province="Thái Nguyên" onclick="selectMapProvince('Thái Nguyên')" points="144,56 172,58 170,88 144,88" fill="#78350f"/>
+            <text class="prov-label" x="157" y="75">Thái Nguyên</text>
+
+            <polygon class="prov-shape" data-province="Lạng Sơn" onclick="selectMapProvince('Lạng Sơn')" points="172,58 206,62 198,92 170,88" fill="#d97706"/>
+            <text class="prov-label" x="187" y="77">Lạng Sơn</text>
+
+            <polygon class="prov-shape" data-province="Bắc Ninh" onclick="selectMapProvince('Bắc Ninh')" points="158,88 184,88 182,108 158,108" fill="#92400e"/>
+            <text class="prov-label" x="170" y="100">Bắc Ninh</text>
+
+            <polygon class="prov-shape" data-province="Quảng Ninh" onclick="selectMapProvince('Quảng Ninh')" points="184,88 228,82 220,108 182,108" fill="#b45309"/>
+            <text class="prov-label" x="204" y="98">Quảng Ninh</text>
+
+            <polygon class="prov-shape active" data-province="Hà Nội" onclick="selectMapProvince('Hà Nội')" points="142,88 158,88 158,112 142,112" fill="#c84b31"/>
+            <text class="prov-label" x="150" y="102">Hà Nội</text>
+
+            <polygon class="prov-shape" data-province="Hưng Yên" onclick="selectMapProvince('Hưng Yên')" points="158,108 178,108 176,126 156,126" fill="#d97706"/>
+            <text class="prov-label" x="167" y="119">Hưng Yên</text>
+
+            <polygon class="prov-shape" data-province="Hải Phòng" onclick="selectMapProvince('Hải Phòng')" points="178,108 202,108 196,126 176,126" fill="#78350f"/>
+            <text class="prov-label" x="189" y="119">Hải Phòng</text>
+
+            <polygon class="prov-shape" data-province="Ninh Bình" onclick="selectMapProvince('Ninh Bình')" points="138,112 162,126 156,142 134,132" fill="#92400e"/>
+            <text class="prov-label" x="148" y="128">Ninh Bình</text>
+
+            <!-- MIỀN TRUNG (11 tỉnh thành) -->
+            <polygon class="prov-shape" data-province="Thanh Hóa" onclick="selectMapProvince('Thanh Hóa')" points="115,126 146,136 142,165 112,155" fill="#d97706"/>
+            <text class="prov-label" x="129" y="148">Thanh Hóa</text>
+
+            <polygon class="prov-shape" data-province="Nghệ An" onclick="selectMapProvince('Nghệ An')" points="104,155 144,165 152,195 108,185" fill="#b45309"/>
+            <text class="prov-label" x="127" y="177">Nghệ An</text>
+
+            <polygon class="prov-shape" data-province="Hà Tĩnh" onclick="selectMapProvince('Hà Tĩnh')" points="122,188 156,195 162,218 130,212" fill="#78350f"/>
+            <text class="prov-label" x="143" y="206">Hà Tĩnh</text>
+
+            <polygon class="prov-shape" data-province="Quảng Trị" onclick="selectMapProvince('Quảng Trị')" points="136,214 166,220 176,246 148,242" fill="#d97706"/>
+            <text class="prov-label" x="157" y="233">Quảng Trị</text>
+
+            <polygon class="prov-shape" data-province="Huế" onclick="selectMapProvince('Huế')" points="152,243 182,247 190,266 160,264" fill="#92400e"/>
+            <text class="prov-label" x="171" y="257">Huế</text>
+
+            <polygon class="prov-shape" data-province="Đà Nẵng" onclick="selectMapProvince('Đà Nẵng')" points="164,264 196,267 204,288 172,286" fill="#2d6a4f"/>
+            <text class="prov-label" x="184" y="279">Đà Nẵng</text>
+
+            <polygon class="prov-shape" data-province="Quảng Ngãi" onclick="selectMapProvince('Quảng Ngãi')" points="172,286 210,289 216,314 178,312" fill="#b45309"/>
+            <text class="prov-label" x="194" y="303">Quảng Ngãi</text>
+
+            <polygon class="prov-shape" data-province="Gia Lai" onclick="selectMapProvince('Gia Lai')" points="178,312 222,314 226,346 182,344" fill="#451a03"/>
+            <text class="prov-label" x="202" y="332">Gia Lai</text>
+
+            <polygon class="prov-shape" data-province="Đắk Lắk" onclick="selectMapProvince('Đắk Lắk')" points="180,344 228,346 226,380 176,376" fill="#78350f"/>
+            <text class="prov-label" x="202" y="365">Đắk Lắk</text>
+
+            <polygon class="prov-shape" data-province="Khánh Hòa" onclick="selectMapProvince('Khánh Hòa')" points="204,380 232,380 226,412 198,406" fill="#d97706"/>
+            <text class="prov-label" x="214" y="397">Khánh Hòa</text>
+
+            <polygon class="prov-shape" data-province="Lâm Đồng" onclick="selectMapProvince('Lâm Đồng')" points="168,376 204,380 198,418 162,412" fill="#f59e0b"/>
+            <text class="prov-label" x="183" y="399">Lâm Đồng</text>
+
+            <!-- MIỀN NAM (8 tỉnh thành) -->
+            <polygon class="prov-shape" data-province="Tây Ninh" onclick="selectMapProvince('Tây Ninh')" points="122,404 148,402 146,432 118,430" fill="#92400e"/>
+            <text class="prov-label" x="133" y="419">Tây Ninh</text>
+
+            <polygon class="prov-shape" data-province="Đồng Nai" onclick="selectMapProvince('Đồng Nai')" points="148,402 174,412 170,436 146,432" fill="#b45309"/>
+            <text class="prov-label" x="160" y="422">Đồng Nai</text>
+
+            <polygon class="prov-shape" data-province="Hồ Chí Minh" onclick="selectMapProvince('Hồ Chí Minh')" points="142,432 174,436 170,456 138,452" fill="#c84b31"/>
+            <text class="prov-label" x="156" y="446">TP.HCM</text>
+
+            <polygon class="prov-shape" data-province="Đồng Tháp" onclick="selectMapProvince('Đồng Tháp')" points="112,430 142,432 138,456 108,452" fill="#d97706"/>
+            <text class="prov-label" x="125" y="446">Đồng Tháp</text>
+
+            <polygon class="prov-shape" data-province="An Giang" onclick="selectMapProvince('An Giang')" points="84,436 112,432 108,464 80,460" fill="#78350f"/>
+            <text class="prov-label" x="96" y="451">An Giang</text>
+
+            <polygon class="prov-shape" data-province="Vĩnh Long" onclick="selectMapProvince('Vĩnh Long')" points="134,454 166,456 158,480 128,476" fill="#f59e0b"/>
+            <text class="prov-label" x="147" y="469">Vĩnh Long</text>
+
+            <polygon class="prov-shape" data-province="Cần Thơ" onclick="selectMapProvince('Cần Thơ')" points="106,454 134,454 128,482 100,478" fill="#b45309"/>
+            <text class="prov-label" x="117" y="470">Cần Thơ</text>
+
+            <polygon class="prov-shape" data-province="Cà Mau" onclick="selectMapProvince('Cà Mau')" points="96,478 128,482 114,518 88,506" fill="#92400e"/>
+            <text class="prov-label" x="108" y="498">Cà Mau</text>
+
+            <!-- Hoàng Sa & Trường Sa -->
+            <circle cx="262" cy="245" r="5" fill="#2d6a4f"/>
+            <text x="262" y="260" fill="#1b4332" font-size="8" font-weight="700" text-anchor="middle">Hoàng Sa</text>
+            <circle cx="265" cy="430" r="5" fill="#2d6a4f"/>
+            <text x="265" y="445" fill="#1b4332" font-size="8" font-weight="700" text-anchor="middle">Trường Sa</text>
+          </svg>
+          <p style="font-size:12px; color:var(--text-muted); margin-top:8px;">Nhấp trực tiếp vào từng tỉnh thành trên bản đồ để xem thực đơn</p>
+        </div>
+
+        <div class="map-panel">
+          <div id="map-selected-title" style="font-size:18px; color:var(--primary-dark);"></div>
+          <div class="map-menu-grid" id="map-menu-grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="prov_dir_title">Danh Sách Tỉnh Thành Theo Vùng Miền</h2>
+        <p data-i18n="prov_dir_sub">Nhấp vào từng tỉnh thành để xem trọn bộ đặc sản địa phương</p>
+      </div>
+      <div class="province-tabs">
+        <button class="tab-btn active" data-prov-tab="all" data-i18n="tab_all_34">Tất cả (34)</button>
+        <button class="tab-btn" data-prov-tab="mien-bac" data-i18n="nav_north">Miền Bắc</button>
+        <button class="tab-btn" data-prov-tab="mien-trung" data-i18n="nav_central">Miền Trung</button>
+        <button class="tab-btn" data-prov-tab="mien-nam" data-i18n="nav_south">Miền Nam</button>
+      </div>
+      <div class="province-grid" id="province-directory"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="featured_title">Đặc Sản Nổi Bật</h2>
+        <p data-i18n="featured_subtitle">Những món ngon được khách hàng yêu thích nhất trên cả nước</p>
+      </div>
+      <div class="province-tabs">
+        <button class="tab-btn active" data-feat-tab="all">Tất cả</button>
+        <button class="tab-btn" data-feat-tab="mien-bac">Miền Bắc</button>
+        <button class="tab-btn" data-feat-tab="mien-trung">Miền Trung</button>
+        <button class="tab-btn" data-feat-tab="mien-nam">Miền Nam</button>
+      </div>
+      <div class="product-grid" id="featured-products"></div>
+      <div style="text-align:center; margin-top:32px;">
+        <a href="shop.html" class="btn btn-accent" data-i18n="view_all_btn">Xem tất cả 352 đặc sản</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Hương Vị Quê</h4>
+          <p>Hương Vị Quê – Nơi hương quê hội tụ. Mang tinh hoa ẩm thực ba miền Bắc – Trung – Nam đến gần hơn với mọi người.</p>
+        </div>
+        <div>
+          <h4>Liên kết nhanh</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="shop.html">Cửa hàng đặc sản</a></li>
+            <li><a href="cart.html">Giỏ hàng của bạn</a></li>
+            <li><a href="contact.html">Liên hệ & Hỗ trợ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Thông tin liên hệ</h4>
+          <p>Địa chỉ: 117/131 Nguyễn Hữu Cảnh, Phường Thạnh Mỹ Tây, TPHCM</p>
+          <p>Email: buiquocthai080607@gmail.com</p>
+          <p>Hotline: 0326924660</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/Q.T8607" target="_blank" rel="noopener" class="social-link">Facebook</a>
+            <a href="https://www.tiktok.com/@qt080607" target="_blank" rel="noopener" class="social-link">TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Hương Vị Quê - Bài thực hành LAB 1 Thiết Kế Web (6651071068)
+      </div>
+    </div>
+  </footer>
+
+  <script src="Scripts/data.js"></script>
+  <script src="Scripts/app.js"></script>
+</body>
+</html>

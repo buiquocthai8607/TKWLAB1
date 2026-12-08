@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên Hệ - Hương Vị Quê</title>
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-i18n="topbar_ship">Giao hàng toàn quốc • Miễn phí vận chuyển đơn từ 500.000₫</span>
+        <span>Hotline: 0326924660</span>
+      </div>
+      <div>
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="vi" onclick="setLang('vi')">VI</button>
+          <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="Images/logo thương hiệu.jpg" alt="Hương Vị Quê" style="width:40px; height:40px; border-radius:10px; object-fit:cover;">
+        <span>Hương Vị Quê</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-i18n="nav_home">Trang chủ</a>
+        <a href="shop.html" data-i18n="nav_shop">Cửa hàng</a>
+        <a href="shop.html?region=mien-bac" data-i18n="nav_north">Miền Bắc</a>
+        <a href="shop.html?region=mien-trung" data-i18n="nav_central">Miền Trung</a>
+        <a href="shop.html?region=mien-nam" data-i18n="nav_south">Miền Nam</a>
+        <a href="contact.html" class="active" data-i18n="nav_contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div id="auth-slot"></div>
+        <a href="cart.html" class="cart-btn">
+          <span data-i18n="cart_label">Giỏ hàng</span>
+          <span class="cart-count">0</span>
+          <span class="cart-total-text">0₫</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="contact_title">Liên Hệ Với Hương Vị Quê</h2>
+        <p>Hương Vị Quê – Một hành trình, ba miền thương nhớ</p>
+      </div>
+      <div class="detail-grid">
+        <div>
+          <h3 style="color:var(--primary-dark); margin-bottom:14px;" data-i18n="contact_info_title">Thông tin cửa hàng</h3>
+          <p style="margin-bottom:10px;"><strong>Địa chỉ:</strong> 117/131 Nguyễn Hữu Cảnh, Phường Thạnh Mỹ Tây, TPHCM</p>
+          <p style="margin-bottom:10px;"><strong>Hotline:</strong> 0326924660</p>
+          <p style="margin-bottom:10px;"><strong>Email:</strong> buiquocthai080607@gmail.com</p>
+          <p style="margin-bottom:14px;"><strong>Giờ mở cửa:</strong> 08:00 - 21:00 (Thứ 2 - Chủ Nhật)</p>
+          <div style="display:flex; gap:10px; margin-bottom:20px; flex-wrap:wrap;">
+            <a href="https://www.facebook.com/Q.T8607" target="_blank" rel="noopener" class="btn btn-primary" style="padding:8px 18px; font-size:14px;">Facebook</a>
+            <a href="https://www.tiktok.com/@qt080607" target="_blank" rel="noopener" class="btn btn-accent" style="padding:8px 18px; font-size:14px;">TikTok</a>
+          </div>
+          <img src="Images/ban-do-am-thuc-viet-nam.jpg" alt="Bản đồ ẩm thực Việt Nam" style="border-radius:12px;">
+        </div>
+        <div>
+          <h3 style="color:var(--primary-dark); margin-bottom:14px;" data-i18n="contact_form_title">Gửi tin nhắn cho chúng tôi</h3>
+          <form onsubmit="event.preventDefault(); showToast('Đã gửi liên hệ thành công!'); this.reset();" style="display:flex; flex-direction:column; gap:14px;">
+            <input type="text" placeholder="Họ và tên" required style="padding:12px; border:1px solid var(--border); border-radius:8px; font-family:inherit;">
+            <input type="email" placeholder="Email của bạn" required style="padding:12px; border:1px solid var(--border); border-radius:8px; font-family:inherit;">
+            <textarea rows="5" placeholder="Nội dung cần tư vấn..." required style="padding:12px; border:1px solid var(--border); border-radius:8px; font-family:inherit;"></textarea>
+            <button type="submit" class="btn btn-primary" data-i18n="contact_send_btn">Gửi Tin Nhắn</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        © 2026 Hương Vị Quê - 117/131 Nguyễn Hữu Cảnh, P. Thạnh Mỹ Tây, TPHCM • Hotline: 0326924660
+      </div>
+    </div>
+  </footer>
+
+  <script src="Scripts/data.js"></script>
+  <script src="Scripts/app.js"></script>
+</body>
+</html>

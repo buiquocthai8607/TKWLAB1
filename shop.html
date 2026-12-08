@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cửa Hàng Đặc Sản - Hương Vị Quê</title>
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-i18n="topbar_ship">Giao hàng toàn quốc • Miễn phí vận chuyển đơn từ 500.000₫</span>
+        <span>Hotline: 0326924660</span>
+      </div>
+      <div>
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="vi" onclick="setLang('vi')">VI</button>
+          <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="Images/logo thương hiệu.jpg" alt="Hương Vị Quê" style="width:40px; height:40px; border-radius:10px; object-fit:cover;">
+        <span>Hương Vị Quê</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-i18n="nav_home">Trang chủ</a>
+        <a href="shop.html" class="active" data-i18n="nav_shop">Cửa hàng</a>
+        <a href="shop.html?region=mien-bac" data-i18n="nav_north">Miền Bắc</a>
+        <a href="shop.html?region=mien-trung" data-i18n="nav_central">Miền Trung</a>
+        <a href="shop.html?region=mien-nam" data-i18n="nav_south">Miền Nam</a>
+        <a href="contact.html" data-i18n="nav_contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div id="auth-slot"></div>
+        <a href="cart.html" class="cart-btn">
+          <span data-i18n="cart_label">Giỏ hàng</span>
+          <span class="cart-count">0</span>
+          <span class="cart-total-text">0₫</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="search-strip">
+    <div class="container search-strip-inner">
+      <div class="search-box">
+        <input type="text" id="shop-search-input" data-i18n-placeholder="shop_search_ph" placeholder="Tìm nhanh tên món ăn hoặc tỉnh thành...">
+      </div>
+    </div>
+  </section>
+
+  <main class="section" style="padding-top: 32px;">
+    <div class="container shop-layout">
+      <aside class="sidebar">
+        <div class="filter-group">
+          <h4 data-i18n="shop_region_filter">Chọn Vùng Miền</h4>
+          <ul class="filter-list" id="region-filter-list"></ul>
+        </div>
+        <div class="filter-group">
+          <h4 data-i18n="shop_prov_filter">Tỉnh / Thành Phố</h4>
+          <ul class="filter-list" id="province-filter-list"></ul>
+        </div>
+        <div class="filter-group">
+          <h4><span data-i18n="shop_max_price">Mức Giá Tối Đa:</span> <span id="price-value" style="color:var(--accent);">600.000₫</span></h4>
+          <input type="range" id="price-range" min="50000" max="600000" step="10000" value="600000" style="width:100%; accent-color: var(--primary);">
+        </div>
+      </aside>
+
+      <div>
+        <div class="shop-toolbar">
+          <strong id="shop-count">Đang tải...</strong>
+          <div>
+            <label for="shop-sort" style="font-size:14px; margin-right:8px;">Sắp xếp:</label>
+            <select id="shop-sort">
+              <option value="default">Mặc định</option>
+              <option value="price-asc">Giá: Thấp đến Cao</option>
+              <option value="price-desc">Giá: Cao đến Thấp</option>
+              <option value="sold">Bán chạy nhất</option>
+              <option value="rating">Đánh giá cao nhất</option>
+            </select>
+          </div>
+        </div>
+        <div class="product-grid shop-grid-3" id="shop-products"></div>
+        <div class="pagination" id="shop-pagination"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        © 2026 Hương Vị Việt - Bài thực hành LAB 1 Thiết Kế Web (6651071068)
+      </div>
+    </div>
+  </footer>
+
+  <script src="Scripts/data.js"></script>
+  <script src="Scripts/app.js"></script>
+</body>
+</html>
